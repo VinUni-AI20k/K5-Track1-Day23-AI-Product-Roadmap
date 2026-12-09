@@ -101,7 +101,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 | [`ngay-23/`](ngay-23/) | Bài làm: **Nhiệm vụ 0–5** theo đúng thứ tự, cộng AI log |
 | [`docs/`](docs/) | Hướng dẫn từng nhiệm vụ và bản mẫu |
 | [`scripts/`](scripts/) | `tinh_diem.py` tự tính điểm ưu tiên và chi phí mỗi việc; `kiem_nop_bai.py` tự kiểm trước khi nộp |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) · [RULES.md](RULES.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng · quy định |
 
 ## 1. Thông tin người nộp
 
@@ -119,3 +119,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 | 4. Lịch rà soát và khám nghiệm trước | [`ngay-23/4-ra-soat.md`](ngay-23/4-ra-soat.md) |
 | 5. Slide cho lãnh đạo (ở nhà) | [`ngay-23/5-slide-lanh-dao.md`](ngay-23/5-slide-lanh-dao.md) |
 | AI log | [`ngay-23/AI_SUPPORT_LOG.md`](ngay-23/AI_SUPPORT_LOG.md) |
+
+## Góp ý bài lab (30 giây)
+
+Chia sẻ phần hướng dẫn còn khó hiểu qua [form góp ý K5](https://docs.google.com/forms/d/e/1FAIpQLSd8Mh7YkGEn-hnaePgbli4KqJ8-rkzCrFOIjr3YyCcrDs1UHA/viewform), chọn **Track 1**, rồi chọn **L3 · Day23**.
